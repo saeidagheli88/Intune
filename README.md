@@ -38,6 +38,7 @@ Standalone scripts deployed via Intune Script policies.
 | [RemoveApp-Script-Generator](./Scripts/RemoveApp-Script-Generator/) | Tool | Offline HTML GUI that generates Remove/Detect script pairs |
 | [Chrome-LNA-Policy](./Scripts/Chrome-LNA-Policy/) | Windows | Configures the Chrome Local Network Access (LNA) policy |
 | [Convert-CoManaged-To-Intune](./Scripts/Convert-CoManaged-To-Intune/) | Windows | Converts a co-managed device to Intune-only management |
+| [Install-DotNetSecurityUpdate](./Scripts/Install-DotNetSecurityUpdate/) | Windows | Installs the December 2026 .NET Framework security update (CVE-2026-142748) from Windows Update |
 | [Uninstall-Classic-Teams](./Scripts/Uninstall-Classic-Teams/) | Windows | Detects and removes classic Microsoft Teams |
 
 ### 📦 Packages

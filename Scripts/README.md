@@ -45,4 +45,5 @@ Each package lives in its own folder with its scripts, a usage README, and (for 
 |---|---|
 | [Chrome-LNA-Policy](Chrome-LNA-Policy/) | Chrome Local Network Access (LNA) policy |
 | [Convert-CoManaged-To-Intune](Convert-CoManaged-To-Intune/) | Convert a co-managed device to Intune-only management |
+| [Install-DotNetSecurityUpdate](Install-DotNetSecurityUpdate/) | Install the December 2026 .NET Framework security update (CVE-2026-142748) from Windows Update |
 | [Uninstall-Classic-Teams](Uninstall-Classic-Teams/) | Remove classic Microsoft Teams |
